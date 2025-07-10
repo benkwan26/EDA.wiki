@@ -3,12 +3,33 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 # Book Sales
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-1.png "Distribution of Publishing Year")
+
+**Figure 1.1:** Histogram showing the distribution of publishing years from 1900 to 2020. The frequency of publications increases steadily throughout the 20th century, with a sharp rise after 1980 and a peak in the 2000's–2010's, likely reflecting advances in technology, digital publishing, and broader access to publication platforms.
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-2.png "Number of Books Per Genre")
+
+**Figure 1.2:** 
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-3.png "Total Gross Sales Per Author")
+
+**Figure 1.3:** 
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-4.png "Book Ratings Count Per Genre")
+
+**Figure 1.4:** 
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-5.png "Units Sold Per Author Rating")
+
+**Figure 1.5:** 
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-6.png "Sale Price vs. Units Sold")
+
+**Figure 1.6:** 
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-7.png "Book Average Rating vs. Book Ratings Count")
+
+**Figure 1.7:** 
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-8.png "Total Units Sold Over Time")
 
 # Flights
