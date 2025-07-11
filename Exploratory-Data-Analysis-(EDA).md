@@ -2,6 +2,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 
 # Book Sales
 
+Dataset: https://www.kaggle.com/datasets/thedevastator/books-sales-and-ratings
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-1.png "Distribution of Publishing Year")
 
 **Figure 1.1:** Histogram showing the distribution of publishing years from 1900 to 2020. The frequency of publications increases steadily throughout the 20th century, with a sharp rise after 1980 and a peak in the 2000's–2010's, likely reflecting advances in technology, digital publishing, and broader access to publication platforms.
@@ -33,6 +35,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/book-sales-figure-8.png "Total Units Sold Over Time")
 
 # Flights
+
+Dataset: https://github.com/mwaskom/seaborn-data/blob/master/flights.csv
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-1.png "")
 
@@ -67,6 +71,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 **Figure 2.8:**
 
 # Insurance
+
+Dataset: https://www.kaggle.com/datasets/teertha/ushealthinsurancedataset
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-1.png "")
 
@@ -134,6 +140,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 
 # Fisher's Iris
 
+Dataset: https://github.com/mwaskom/seaborn-data/blob/master/iris.csv
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-1.png "")
 
 **Figure 4.1:**
@@ -143,6 +151,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 **Figure 4.2:**
 
 # Movie Profits
+
+Dataset: https://www.kaggle.com/datasets/sujaykapadnis/horror-movies-profits-dataset
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-1.png "")
 
@@ -174,6 +184,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 
 # Netflix
 
+Dataset: https://www.kaggle.com/datasets/riturajsingh99/netflix-userbase
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-1.png "")
 
 **Figure 6.1:**
@@ -199,6 +211,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 **Figure 6.6:**
 
 # Olympics
+
+Dataset: https://www.kaggle.com/datasets/bhanupratapbiswas/olympic-data
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-1.png "")
 
@@ -253,6 +267,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 **Figure 7.13:**
 
 # Shopping Trends
+
+Dataset: https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-1.png "")
 
@@ -312,6 +328,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 
 # Volleyball
 
+Dataset: https://www.kaggle.com/datasets/yeganehbavafa/vnl-men-2023
+
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-1.png "")
 
 **Figure 9.1:**
@@ -349,6 +367,8 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 **Figure 9.9:**
 
 # YouTube
+
+Dataset: https://www.kaggle.com/datasets/nelgiriyewithana/global-youtube-statistics-2023
 
 ![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-1.png "")
 
