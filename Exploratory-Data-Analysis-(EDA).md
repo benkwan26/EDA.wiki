@@ -34,22 +34,6 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 
 # Flights
 
-# Insurance
-
-# Fisher's Iris
-
-# Movie Profits
-
-# Netflix
-
-# Olympics
-
-# Shopping Trends
-
-# Volleyball
-
-# YouTube
-
 https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-1.png
 https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-3.png
@@ -58,14 +42,10 @@ https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-5.png
 https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-6.png
 https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-7.png
 https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-8.png
+
+# Insurance
+
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-13.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-14.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-15.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-16.png
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-3.png
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-4.png
@@ -74,8 +54,21 @@ https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-6.png
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-7.png
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-8.png
 https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-9.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-10.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-11.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-12.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-13.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-14.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-15.png
+https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-16.png
+
+# Fisher's Iris
+
 https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-1.png
 https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-2.png
+
+# Movie Profits
+
 https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-1.png
 https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-3.png
@@ -83,17 +76,19 @@ https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-4.png
 https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-5.png
 https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-6.png
 https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-7.png
+
+# Netflix
+
 https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-1.png
 https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-3.png
 https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-4.png
 https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-5.png
 https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-6.png
+
+# Olympics
+
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-13.png
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-3.png
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-4.png
@@ -102,12 +97,14 @@ https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-6.png
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-7.png
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-8.png
 https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-9.png
+https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-10.png
+https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-11.png
+https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-12.png
+https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-13.png
+
+# Shopping Trends
+
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-13.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-14.png
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-3.png
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-4.png
@@ -116,6 +113,14 @@ https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-6.png
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-7.png
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-8.png
 https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-9.png
+https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-10.png
+https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-11.png
+https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-12.png
+https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-13.png
+https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-14.png
+
+# Volleyball
+
 https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-1.png
 https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-2.png
 https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-3.png
@@ -125,3 +130,27 @@ https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-6.png
 https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-7.png
 https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-8.png
 https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-9.png
+
+# YouTube
+
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-1.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-2.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-3.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-4.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-5.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-6.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-7.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-8.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-9.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-10.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-11.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-12.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-13.png
+https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-14.png
+
+
+
+
+
+
+
