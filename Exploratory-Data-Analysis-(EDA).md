@@ -34,123 +34,374 @@ Welcome to my EDA portfolio — a collection of data deep dives across various d
 
 # Flights
 
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-7.png
-https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-8.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-1.png "")
+
+**Figure 2.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-2.png "")
+
+**Figure 2.2:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-3.png "")
+
+**Figure 2.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-4.png "")
+
+**Figure 2.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-5.png "")
+
+**Figure 2.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-6.png "")
+
+**Figure 2.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-7.png "")
+
+**Figure 2.7:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/flights-figure-8.png "")
+
+**Figure 2.8:**
 
 # Insurance
 
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-7.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-8.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-9.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-13.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-14.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-15.png
-https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-16.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-1.png "")
+
+**Figure 3.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-2.png "")
+
+**Figure 3.2:**
+ 
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-3.png "")
+
+**Figure 3.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-4.png "")
+
+**Figure 3.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-5.png "")
+
+**Figure 3.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-6.png "")
+
+**Figure 3.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-7.png "")
+
+**Figure 3.7:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-8.png "")
+
+**Figure 3.8:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-9.png "")
+
+**Figure 3.9:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-10.png "")
+
+**Figure 3.10:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-11.png "")
+
+**Figure 3.11:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-12.png "")
+
+**Figure 3.12:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-13.png "")
+
+**Figure 3.13:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-14.png "")
+
+**Figure 3.14:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-15.png "")
+
+**Figure 3.15:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/insurance-figure-16.png "")
+
+**Figure 3.16:**
 
 # Fisher's Iris
 
-https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-2.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-1.png "")
+
+**Figure 4.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/iris-figure-2.png "")
+
+**Figure 4.2:**
 
 # Movie Profits
 
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-7.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-1.png "")
+
+**Figure 5.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-2.png "")
+
+**Figure 5.2:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-3.png "")
+
+**Figure 5.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-4.png "")
+
+**Figure 5.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-5.png "")
+
+**Figure 5.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-6.png "")
+
+**Figure 5.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/movie-profits-figure-7.png "")
+
+**Figure 5.7:**
 
 # Netflix
 
-https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-6.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-1.png "")
+
+**Figure 6.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-2.png "")
+
+**Figure 6.2:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-3.png "")
+
+**Figure 6.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-4.png "")
+
+**Figure 6.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-5.png "")
+
+**Figure 6.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/netflix-figure-6.png "")
+
+**Figure 6.6:**
 
 # Olympics
 
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-7.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-8.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-9.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-13.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-1.png "")
+
+**Figure 7.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-2.png "")
+
+**Figure 7.2:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-3.png "")
+
+**Figure 7.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-4.png "")
+
+**Figure 7.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-5.png "")
+
+**Figure 7.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-6.png "")
+
+**Figure 7.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-7.png "")
+
+**Figure 7.7:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-8.png "")
+
+**Figure 7.8:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-9.png "")
+
+**Figure 7.9:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-10.png "")
+
+**Figure 7.10:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-11.png "")
+
+**Figure 7.11:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-12.png "")
+
+**Figure 7.12:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/olympics-figure-13.png "")
+
+**Figure 7.13:**
 
 # Shopping Trends
 
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-7.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-8.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-9.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-13.png
-https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-14.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-1.png "")
+
+**Figure 8.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-2.png "")
+
+**Figure 8.2:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-3.png "")
+
+**Figure 8.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-4.png "")
+
+**Figure 8.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-5.png "")
+
+**Figure 8.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-6.png "")
+
+**Figure 8.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-7.png "")
+
+**Figure 8.7:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-8.png "")
+
+**Figure 8.8:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-9.png "")
+
+**Figure 8.9:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-10.png "")
+
+**Figure 8.10:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-11.png "")
+
+**Figure 8.11:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-12.png "")
+
+**Figure 8.12:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-13.png "")
+
+**Figure 8.13:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/shopping-trends-figure-14.png "")
+
+**Figure 8.14:**
 
 # Volleyball
 
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-7.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-8.png
-https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-9.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-1.png "")
+
+**Figure 9.1:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-2.png "")
+
+**Figure 9.2:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-3.png "")
+
+**Figure 9.3:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-4.png "")
+
+**Figure 9.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-5.png "")
+
+**Figure 9.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-6.png "")
+
+**Figure 9.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-7.png "")
+
+**Figure 9.7:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-8.png "")
+
+**Figure 9.8:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/volleyball-figure-9.png "")
+
+**Figure 9.9:**
 
 # YouTube
 
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-1.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-2.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-3.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-4.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-5.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-6.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-7.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-8.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-9.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-10.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-11.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-12.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-13.png
-https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-14.png
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-1.png "")
 
+**Figure 10.1:**
 
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-2.png "")
 
+**Figure 10.2:**
 
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-3.png "")
 
+**Figure 10.3:**
 
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-4.png "")
 
+**Figure 10.4:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-5.png "")
+
+**Figure 10.5:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-6.png "")
+
+**Figure 10.6:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-7.png "")
+
+**Figure 10.7:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-8.png "")
+
+**Figure 10.8:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-9.png "")
+
+**Figure 10.9:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-10.png "")
+
+**Figure 10.10:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-11.png "")
+
+**Figure 10.11:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-12.png "")
+
+**Figure 10.12:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-13.png "")
+
+**Figure 10.13:**
+
+![alt text](https://github.com/benkwan26/EDA/blob/main/figures/youtube-figure-14.png "")
+
+**Figure 10.14:**
